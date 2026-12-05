@@ -1,0 +1,197 @@
+[
+ {
+  "id": "ahamo-40",
+  "name": "ahamo",
+  "plan": "ahamo 段階制プラン（〜40GB）",
+  "billing": "monthly",
+  "tax": "税込",
+  "initial_fee": 0,
+  "monthly_fee": 3135,
+  "course_fee": null,
+  "term_months": null,
+  "term_label": null,
+  "total_months": 24,
+  "contract": {
+   "min_term_months": null,
+   "cancel_fee": null
+  },
+  "missing": [
+   "この期間で解約したときの解約金（不明）"
+  ],
+  "extra_fees": [],
+  "conditions": "使った量で自動で段階が切り替わる（40GB・60GB・120GB）。事務手数料0円。端末代は別",
+  "campaign": null,
+  "source_url": "https://ahamo.com/plan/",
+  "checked_at": "2026-12-06T03:36:40+09:00",
+  "valid_until": "2026-12-20"
+ },
+ {
+  "id": "ahamo-60",
+  "name": "ahamo",
+  "plan": "ahamo 段階制プラン（〜60GB）",
+  "billing": "monthly",
+  "tax": "税込",
+  "initial_fee": 0,
+  "monthly_fee": 4125,
+  "course_fee": null,
+  "term_months": null,
+  "term_label": null,
+  "total_months": 24,
+  "contract": {
+   "min_term_months": null,
+   "cancel_fee": null
+  },
+  "missing": [
+   "この期間で解約したときの解約金（不明）"
+  ],
+  "extra_fees": [],
+  "conditions": "使った量で自動で段階が切り替わる（40GB・60GB・120GB）。事務手数料0円。端末代は別",
+  "campaign": null,
+  "source_url": "https://ahamo.com/plan/",
+  "checked_at": "2026-12-06T03:36:40+09:00",
+  "valid_until": "2026-12-20"
+ },
+ {
+  "id": "ahamo-120",
+  "name": "ahamo",
+  "plan": "ahamo 段階制プラン（〜120GB）",
+  "billing": "monthly",
+  "tax": "税込",
+  "initial_fee": 0,
+  "monthly_fee": 5115,
+  "course_fee": null,
+  "term_months": null,
+  "term_label": null,
+  "total_months": 24,
+  "contract": {
+   "min_term_months": null,
+   "cancel_fee": null
+  },
+  "missing": [
+   "この期間で解約したときの解約金（不明）"
+  ],
+  "extra_fees": [],
+  "conditions": "使った量で自動で段階が切り替わる（40GB・60GB・120GB）。120GBを超えると通信制限。事務手数料0円。端末代は別",
+  "campaign": null,
+  "source_url": "https://ahamo.com/plan/",
+  "checked_at": "2026-12-06T03:36:40+09:00",
+  "valid_until": "2026-12-20"
+ },
+ {
+  "id": "mineo-3",
+  "name": "mineo",
+  "plan": "マイピタ デュアルタイプ 3GB",
+  "billing": "monthly",
+  "tax": "税込",
+  "initial_fee": 3850,
+  "monthly_fee": 1298,
+  "course_fee": null,
+  "term_months": null,
+  "term_label": null,
+  "total_months": 24,
+  "contract": {
+   "min_term_months": null,
+   "cancel_fee": 0,
+   "unknown_required_fees": [
+    "電話ユニバーサルサービス料",
+    "ブロードバンドユニバーサルサービス料",
+    "電話リレーサービス料"
+   ]
+  },
+  "missing": [
+   "電話ユニバーサルサービス料（金額は未取得）",
+   "ブロードバンドユニバーサルサービス料（金額は未取得）",
+   "電話リレーサービス料（金額は未取得）"
+  ],
+  "extra_fees": [
+   {
+    "name": "SIMカード発行料",
+    "amount": 440,
+    "when": "once"
+   }
+  ],
+  "conditions": "マイピタ デュアルタイプ（音声通話＋データ通信）。eSIMの場合はSIMカード発行料の代わりにeSIMプロファイル発行料（無料）。MNP転出手数料 無料",
+  "campaign": null,
+  "source_url": "https://mineo.jp/price/",
+  "checked_at": "2026-12-06T03:36:40+09:00",
+  "valid_until": "2026-12-20"
+ },
+ {
+  "id": "mineo-15",
+  "name": "mineo",
+  "plan": "マイピタ デュアルタイプ 15GB",
+  "billing": "monthly",
+  "tax": "税込",
+  "initial_fee": 3850,
+  "monthly_fee": 1958,
+  "course_fee": null,
+  "term_months": null,
+  "term_label": null,
+  "total_months": 24,
+  "contract": {
+   "min_term_months": null,
+   "cancel_fee": 0,
+   "unknown_required_fees": [
+    "電話ユニバーサルサービス料",
+    "ブロードバンドユニバーサルサービス料",
+    "電話リレーサービス料"
+   ]
+  },
+  "missing": [
+   "電話ユニバーサルサービス料（金額は未取得）",
+   "ブロードバンドユニバーサルサービス料（金額は未取得）",
+   "電話リレーサービス料（金額は未取得）"
+  ],
+  "extra_fees": [
+   {
+    "name": "SIMカード発行料",
+    "amount": 440,
+    "when": "once"
+   }
+  ],
+  "conditions": "マイピタ デュアルタイプ（音声通話＋データ通信）。eSIMの場合はSIMカード発行料の代わりにeSIMプロファイル発行料（無料）。MNP転出手数料 無料",
+  "campaign": null,
+  "source_url": "https://mineo.jp/price/",
+  "checked_at": "2026-12-06T03:36:40+09:00",
+  "valid_until": "2026-12-20"
+ },
+ {
+  "id": "mineo-30",
+  "name": "mineo",
+  "plan": "マイピタ デュアルタイプ 30GB",
+  "billing": "monthly",
+  "tax": "税込",
+  "initial_fee": 3850,
+  "monthly_fee": 2178,
+  "course_fee": null,
+  "term_months": null,
+  "term_label": null,
+  "total_months": 24,
+  "contract": {
+   "min_term_months": null,
+   "cancel_fee": 0,
+   "unknown_required_fees": [
+    "電話ユニバーサルサービス料",
+    "ブロードバンドユニバーサルサービス料",
+    "電話リレーサービス料"
+   ]
+  },
+  "missing": [
+   "電話ユニバーサルサービス料（金額は未取得）",
+   "ブロードバンドユニバーサルサービス料（金額は未取得）",
+   "電話リレーサービス料（金額は未取得）"
+  ],
+  "extra_fees": [
+   {
+    "name": "SIMカード発行料",
+    "amount": 440,
+    "when": "once"
+   }
+  ],
+  "conditions": "マイピタ デュアルタイプ（音声通話＋データ通信）。eSIMの場合はSIMカード発行料の代わりにeSIMプロファイル発行料（無料）。MNP転出手数料 無料",
+  "campaign": null,
+  "source_url": "https://mineo.jp/price/",
+  "checked_at": "2026-12-06T03:36:40+09:00",
+  "valid_until": "2026-12-20"
+ }
+]
