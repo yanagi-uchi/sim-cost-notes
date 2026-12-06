@@ -97,25 +97,25 @@
   }
  },
  "base_url": "https://yanagi-uchi.github.io/sim-cost-notes",
- "build_id": "f2cc8d0a1e16fbc9",
+ "build_id": "9d615fa393c2bcfd",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "404.html": "6258ce9b9c7956312f2b6f31a92a57bd7093fe98bb9b3e2fb5d0c5ed07d83816",
-  "a/sim-total-cost-by-data/index.html": "ec5a5036b922b710595b7f07a16900abbcb470254f862a90a33e9aa3b70b0e35",
-  "about/index.html": "e6d4b554484b0f3e69ba1a89e892a948fc45df2115596d960c45a8a00431fe36",
-  "ad-policy/index.html": "598f62a5c25e903e62ce5b94f8fa7d61d842f7cf7fa3f5b59e87a5f306f1ce78",
+  "404.html": "4d086404360cc0b4b9b0b21c31437c16338342c7a71231e6501a4d6377474c98",
+  "a/sim-total-cost-by-data/index.html": "02aada2b29e231093c7bdc9517c7250ceae4664f05f303bd6f24e32dc219a617",
+  "about/index.html": "0ca52548707329a3574c3e050e6d9f2385e9b2bc24ba40a93ab0c2af8c17d6c0",
+  "ad-policy/index.html": "cd04f43d0850962dc9abb98d82cb19c291776bde772ea3687b97c3d76fcacd77",
   "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
   "assets/prices.json": "9c2dfe50db879aa036c7ba311cb3aef3bf0ad76d1041ec0dd36d8367d540abc1",
   "assets/style.css": "e8b37263e2147529ab59fd2c755121553f582165ba542e217b79142cc5351ef2",
   "assets/t.js": "64d184c63a26e9b6ff8f1d16dcc4b5568f622f45670b51c5efb371099c37cf0f",
   "assets/tools/total-cost.js": "9132c552e7b01a91f3ad1bcb5c3611d409a676e88ca45baf32c2ca7f48829f34",
-  "changelog/index.html": "183a49fa3d5987a37e7d8c1aef3ccf8b231db797ec546cb083f62fee33f91a96",
-  "index.html": "c43043e34a1ab260474700854bb9eb893a400b66335c418b5096522ef20eda06",
-  "privacy/index.html": "d70087970371dcbad8ec9cb6e8cbfaff8514c1598718dbe77a26d12e965b0689",
+  "changelog/index.html": "05640243b8d621ed2700c39e471c11a22dbf4f3bf02e72479bb9ee9012c2597e",
+  "index.html": "bd5cbcdef95a14ee9a7c47426eeb1a8f0673ffe4e06d4da4ffdc9486caea2b41",
+  "privacy/index.html": "736e211d0ff33d2cf9d6f510fded3b0855003db5e317dead15dba6ee30d56997",
   "robots.txt": "aa831829463fd0a3ad6993804c858b4127d9b2b5e02ea6d7cd86479240ad850e",
   "sitemap.xml": "fa0bb1b7b77beb1523bdd7c2ce1f7fb44509e92c8daf2b919b544b25c8633cca",
-  "tools/total-cost/index.html": "ac494429bae093b1c46bd2c37117b8b89ce1f2c37d363daff6e4a0c9fd656153"
+  "tools/total-cost/index.html": "2f3cdcd751b256fcdb0cb2781b794205875b28fc180d3b7d766c8f7bf816ca30"
  },
  "prices": {
   "current": [
