@@ -97,25 +97,25 @@
   }
  },
  "base_url": "https://yanagi-uchi.github.io/sim-cost-notes",
- "build_id": "9e4d403110dd72dd",
+ "build_id": "e970bca22b7736de",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "404.html": "9ed589f8fcfa38d9759bb26513c41a118767fe3656bfabec15d1c146a106bcf0",
-  "a/sim-total-cost-by-data/index.html": "6954118f2bc84e2fe0687a668bf76b565dfc24e237e3ec597311bc27e53d58a1",
-  "about/index.html": "e5fe741a14954af9003b9f1dec27e5c2e4d805708af51e5b3e2ac7b2ae67abfe",
-  "ad-policy/index.html": "397b1fd6b65a07ff80f2f9dc7c8aa8ca5d8fb4559ce3af5cea2cc425f7fa1372",
+  "404.html": "0ae3cd35e2ca42a5424f9e3028f58e5f6b5a61f2035996d78d3ee1fdd19c99ee",
+  "a/sim-total-cost-by-data/index.html": "d10aadc438ef66ea355d7665fd94bb584477f8d469f569466eff1066c9e61781",
+  "about/index.html": "8e350106d962af96f292bd9ceb91f9f5e285a36fe6cc0e72fd3e5f4905c32024",
+  "ad-policy/index.html": "e568b66b7a79eab41a9c22e2a716a141d34493e1ce9b5554024d19e4e83a6b4c",
   "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
-  "assets/prices.json": "9c2dfe50db879aa036c7ba311cb3aef3bf0ad76d1041ec0dd36d8367d540abc1",
+  "assets/prices.json": "9fa59611a06752a3a5ea456df3c5dace3d19e4318bb559be6d31fa3349762759",
   "assets/style.css": "e8b37263e2147529ab59fd2c755121553f582165ba542e217b79142cc5351ef2",
   "assets/t.js": "64d184c63a26e9b6ff8f1d16dcc4b5568f622f45670b51c5efb371099c37cf0f",
   "assets/tools/total-cost.js": "9132c552e7b01a91f3ad1bcb5c3611d409a676e88ca45baf32c2ca7f48829f34",
-  "changelog/index.html": "7a120128e37acabde08264733189ca9da21525adc49458c17da85745cf8a5eb1",
-  "index.html": "0e18bc89019704427cca98d6629670783530ce22d7ddeff9e902d88ddf6998cd",
-  "privacy/index.html": "f145339ecea3b7f7dc46008ba836c7dc2b065cbd16297bbb1aea22b44b5a305f",
+  "changelog/index.html": "7f8e8fff914517422f2984fc69a7fe77796c899bcb421e318c3f120977631772",
+  "index.html": "b6faa8e7c7874abe1de1fcd447f1e5b4b92d8a927c36a5df9c996cbd88faeb79",
+  "privacy/index.html": "4e2c6c4aba4b14d9ac45cf62db94293a5753f5c88fcbb27656f9f5c0c1931869",
   "robots.txt": "aa831829463fd0a3ad6993804c858b4127d9b2b5e02ea6d7cd86479240ad850e",
   "sitemap.xml": "fa0bb1b7b77beb1523bdd7c2ce1f7fb44509e92c8daf2b919b544b25c8633cca",
-  "tools/total-cost/index.html": "50d5bb498ea60215e09bf9c77b6505363d987b0255bda16fa59436dbc0217f8a"
+  "tools/total-cost/index.html": "6e8346a3509e380d30902d9fe505178526c0b692167a54189432c7703f9fb1f5"
  },
  "prices": {
   "current": [
@@ -127,7 +127,7 @@
    "mineo-30"
   ],
   "hidden": [],
-  "next_expiry": "2026-12-20"
+  "next_expiry": "2026-12-21"
  },
  "schema": "affiliate-desk-build/1",
  "site_id": "sim",
