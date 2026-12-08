@@ -22,8 +22,8 @@
   "conditions": "使った量で自動で段階が切り替わる（40GB・60GB・120GB）。事務手数料0円。端末代は別",
   "campaign": null,
   "source_url": "https://ahamo.com/plan/",
-  "checked_at": "2026-12-08T00:05:10+09:00",
-  "valid_until": "2026-12-22"
+  "checked_at": "2026-12-09T00:06:03+09:00",
+  "valid_until": "2026-12-23"
  },
  {
   "id": "ahamo-60",
@@ -48,8 +48,8 @@
   "conditions": "使った量で自動で段階が切り替わる（40GB・60GB・120GB）。事務手数料0円。端末代は別",
   "campaign": null,
   "source_url": "https://ahamo.com/plan/",
-  "checked_at": "2026-12-08T00:05:10+09:00",
-  "valid_until": "2026-12-22"
+  "checked_at": "2026-12-09T00:06:03+09:00",
+  "valid_until": "2026-12-23"
  },
  {
   "id": "ahamo-120",
@@ -74,8 +74,8 @@
   "conditions": "使った量で自動で段階が切り替わる（40GB・60GB・120GB）。120GBを超えると通信制限。事務手数料0円。端末代は別",
   "campaign": null,
   "source_url": "https://ahamo.com/plan/",
-  "checked_at": "2026-12-08T00:05:10+09:00",
-  "valid_until": "2026-12-22"
+  "checked_at": "2026-12-09T00:06:03+09:00",
+  "valid_until": "2026-12-23"
  },
  {
   "id": "mineo-3",
@@ -113,8 +113,8 @@
   "conditions": "マイピタ デュアルタイプ（音声通話＋データ通信）。eSIMの場合はSIMカード発行料の代わりにeSIMプロファイル発行料（無料）。MNP転出手数料 無料",
   "campaign": null,
   "source_url": "https://mineo.jp/price/",
-  "checked_at": "2026-12-08T00:05:10+09:00",
-  "valid_until": "2026-12-22"
+  "checked_at": "2026-12-09T00:06:03+09:00",
+  "valid_until": "2026-12-23"
  },
  {
   "id": "mineo-15",
@@ -152,8 +152,8 @@
   "conditions": "マイピタ デュアルタイプ（音声通話＋データ通信）。eSIMの場合はSIMカード発行料の代わりにeSIMプロファイル発行料（無料）。MNP転出手数料 無料",
   "campaign": null,
   "source_url": "https://mineo.jp/price/",
-  "checked_at": "2026-12-08T00:05:10+09:00",
-  "valid_until": "2026-12-22"
+  "checked_at": "2026-12-09T00:06:03+09:00",
+  "valid_until": "2026-12-23"
  },
  {
   "id": "mineo-30",
@@ -191,7 +191,7 @@
   "conditions": "マイピタ デュアルタイプ（音声通話＋データ通信）。eSIMの場合はSIMカード発行料の代わりにeSIMプロファイル発行料（無料）。MNP転出手数料 無料",
   "campaign": null,
   "source_url": "https://mineo.jp/price/",
-  "checked_at": "2026-12-08T00:05:10+09:00",
-  "valid_until": "2026-12-22"
+  "checked_at": "2026-12-09T00:06:03+09:00",
+  "valid_until": "2026-12-23"
  }
 ]
