@@ -220,17 +220,17 @@
   }
  },
  "base_url": "https://yanagi-uchi.github.io/sim-cost-notes",
- "build_id": "3d23c911197a984c",
+ "build_id": "5ac11503662c38fd",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "404.html": "0ae3cd35e2ca42a5424f9e3028f58e5f6b5a61f2035996d78d3ee1fdd19c99ee",
-  "a/sim-switch-costs-mnp-fees/index.html": "3f76d497668d513d6bf31483fe748579f8fe0d029829fc058be9515b6cdd5463",
-  "a/sim-total-cost-by-data/index.html": "a9ea5c1b4c0a50034c2db8a90ae27b00feb6f96fb5e0a7d3256731340f2b70e2",
+  "a/sim-switch-costs-mnp-fees/index.html": "90c8facac16683a53c7d9442ba3c1861a4a6bd7c4f0c6c9c208a1f8e371a01ca",
+  "a/sim-total-cost-by-data/index.html": "b550f42084c319bd47534b9a47709218a97110d5fa11844c38a72f53bbd1222d",
   "about/index.html": "8e350106d962af96f292bd9ceb91f9f5e285a36fe6cc0e72fd3e5f4905c32024",
   "ad-policy/index.html": "e568b66b7a79eab41a9c22e2a716a141d34493e1ce9b5554024d19e4e83a6b4c",
   "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
-  "assets/prices.json": "24e26058ac105877fa26cba4567ec556ce16e977521758569b42656b843e9c84",
+  "assets/prices.json": "c2617d62402c73884f0b277bfe0c7477baf52ddb21b256759057c7772700bd1a",
   "assets/style.css": "e8b37263e2147529ab59fd2c755121553f582165ba542e217b79142cc5351ef2",
   "assets/t.js": "053c839896f239f36a0a66fe93b20a6c2225b04c2b76834563dc315acfc5bce5",
   "assets/tools/total-cost.js": "9132c552e7b01a91f3ad1bcb5c3611d409a676e88ca45baf32c2ca7f48829f34",
@@ -239,7 +239,7 @@
   "privacy/index.html": "4e2c6c4aba4b14d9ac45cf62db94293a5753f5c88fcbb27656f9f5c0c1931869",
   "robots.txt": "aa831829463fd0a3ad6993804c858b4127d9b2b5e02ea6d7cd86479240ad850e",
   "sitemap.xml": "3f497b0ef98308ca99146b2ec9503db432588974230c68a5751787e0b48b1d13",
-  "tools/total-cost/index.html": "29e16a02d5bc8da757420435d646064c6f863a633c08f6aed2c4260d6a5a0747"
+  "tools/total-cost/index.html": "a2a2a82f9dbe810fe1fa68a8dccedfa8ea89f6cda13fe8e0365fd5c5010fc936"
  },
  "prices": {
   "current": [
@@ -251,7 +251,7 @@
    "mineo-30"
   ],
   "hidden": [],
-  "next_expiry": "2026-12-27"
+  "next_expiry": "2026-12-28"
  },
  "schema": "affiliate-desk-build/1",
  "site_id": "sim",
