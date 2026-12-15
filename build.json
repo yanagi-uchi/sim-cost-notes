@@ -302,18 +302,18 @@
   }
  },
  "base_url": "https://yanagi-uchi.github.io/sim-cost-notes",
- "build_id": "1560fc0ffffb5c01",
+ "build_id": "f8067c26f46383dc",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "404.html": "0ae3cd35e2ca42a5424f9e3028f58e5f6b5a61f2035996d78d3ee1fdd19c99ee",
-  "a/sim-data-usage-estimate/index.html": "dad32eb3d2acf2311548cb78b3a9b1756c6d65bd7a7ab7034695c6462649e92c",
-  "a/sim-switch-costs-mnp-fees/index.html": "2438fb9a384f99358f51fa66fd95d45af69ac0f86b9bb82af4d254b422f2a966",
-  "a/sim-total-cost-by-data/index.html": "a8fc42f0a5ba96a9b07e822d5f9ad8698115a252cb7c7f55649a7efd242dc279",
+  "a/sim-data-usage-estimate/index.html": "378c812320a16fe12520cea430ed8d37470c5a181e1f76ad08525da8ddd1027f",
+  "a/sim-switch-costs-mnp-fees/index.html": "761d37a004e80fe271155eb36f58495a7d57574bfa28611e46e1bd768f43fd0c",
+  "a/sim-total-cost-by-data/index.html": "13af313314ac49d9623c49c4c6466ff3676ca97188a18620fb6465f4a14e451e",
   "about/index.html": "8e350106d962af96f292bd9ceb91f9f5e285a36fe6cc0e72fd3e5f4905c32024",
   "ad-policy/index.html": "e568b66b7a79eab41a9c22e2a716a141d34493e1ce9b5554024d19e4e83a6b4c",
   "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
-  "assets/prices.json": "a33e8d1f6ebd54f9ee47220a7c6340ad39c53b3c38ee2b4f5a8fff6e8eafa6e8",
+  "assets/prices.json": "fa18b4860c44091f68dd7ee6ccd40d1cb65fe0a7188b5b971c68e2cbb62a1910",
   "assets/style.css": "e8b37263e2147529ab59fd2c755121553f582165ba542e217b79142cc5351ef2",
   "assets/t.js": "053c839896f239f36a0a66fe93b20a6c2225b04c2b76834563dc315acfc5bce5",
   "assets/tools/total-cost.js": "9132c552e7b01a91f3ad1bcb5c3611d409a676e88ca45baf32c2ca7f48829f34",
@@ -322,7 +322,7 @@
   "privacy/index.html": "4e2c6c4aba4b14d9ac45cf62db94293a5753f5c88fcbb27656f9f5c0c1931869",
   "robots.txt": "aa831829463fd0a3ad6993804c858b4127d9b2b5e02ea6d7cd86479240ad850e",
   "sitemap.xml": "1c114093f4b20034e104d22007d12a339498b05bf025de45eacc210e3647207b",
-  "tools/total-cost/index.html": "18fa4144767ab58e2cfb8524500fb36da4faba5d01382938b380bc7235ed2770"
+  "tools/total-cost/index.html": "d3f2192f222fe23e6b682b322860cb83da09c136522be820ee88a82fc04ec746"
  },
  "prices": {
   "current": [
@@ -334,7 +334,7 @@
    "mineo-30"
   ],
   "hidden": [],
-  "next_expiry": "2026-12-29"
+  "next_expiry": "2026-12-30"
  },
  "schema": "affiliate-desk-build/1",
  "site_id": "sim",
