@@ -299,17 +299,126 @@
     "mineo-price"
    ],
    "url_path": "a/sim-data-usage-estimate/"
+  },
+  "sim-004": {
+   "cited": [
+    "ahamo-plan",
+    "rakuten-saikyo",
+    "mineo-price",
+    "iijmio-spec",
+    "povo-spec-detail",
+    "mineo-price",
+    "ahamo-plan",
+    "rakuten-saikyo",
+    "mineo-price",
+    "mineo-price",
+    "mineo-price",
+    "iijmio-spec",
+    "povo-spec-detail",
+    "iijmio-spec",
+    "ahamo-plan",
+    "rakuten-saikyo",
+    "ahamo-plan",
+    "mineo-price",
+    "iijmio-spec",
+    "mineo-price",
+    "iijmio-spec",
+    "iijmio-spec",
+    "iijmio-spec",
+    "iijmio-spec",
+    "povo-spec-detail",
+    "povo-spec-detail",
+    "ahamo-plan",
+    "mineo-price",
+    "mineo-price",
+    "ahamo-plan",
+    "povo-spec-detail",
+    "rakuten-saikyo",
+    "iijmio-spec",
+    "mineo-price",
+    "povo-spec-detail",
+    "rakuten-saikyo",
+    "ahamo-plan",
+    "iijmio-spec",
+    "povo-spec-detail",
+    "iijmio-spec",
+    "mineo-price",
+    "rakuten-saikyo",
+    "ahamo-plan",
+    "iijmio-spec",
+    "mineo-price",
+    "povo-spec-detail",
+    "rakuten-saikyo",
+    "ahamo-plan",
+    "rakuten-saikyo",
+    "iijmio-spec",
+    "povo-spec-detail",
+    "ahamo-plan",
+    "ahamo-plan",
+    "rakuten-saikyo",
+    "povo-spec-detail",
+    "ahamo-plan",
+    "rakuten-saikyo",
+    "mineo-price",
+    "iijmio-spec",
+    "povo-spec-detail"
+   ],
+   "links": [],
+   "offers": [
+    [
+     "mineo",
+     "NONE"
+    ],
+    [
+     "rakuten-mobile",
+     "NONE"
+    ],
+    [
+     "iijmio",
+     "NONE"
+    ],
+    [
+     "povo",
+     "NONE"
+    ],
+    [
+     "ahamo",
+     "NONE"
+    ],
+    [
+     "rakuten-mobile",
+     "NONE"
+    ],
+    [
+     "linemo",
+     "NONE"
+    ],
+    [
+     "mineo",
+     "NONE"
+    ]
+   ],
+   "path": "a/sim-switch-choose-by-usage-pattern/index.html",
+   "sources": [
+    "ahamo-plan",
+    "rakuten-saikyo",
+    "mineo-price",
+    "iijmio-spec",
+    "povo-spec-detail"
+   ],
+   "url_path": "a/sim-switch-choose-by-usage-pattern/"
   }
  },
  "base_url": "https://yanagi-uchi.github.io/sim-cost-notes",
- "build_id": "f8067c26f46383dc",
+ "build_id": "ed90c5e5878d4c30",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "404.html": "0ae3cd35e2ca42a5424f9e3028f58e5f6b5a61f2035996d78d3ee1fdd19c99ee",
-  "a/sim-data-usage-estimate/index.html": "378c812320a16fe12520cea430ed8d37470c5a181e1f76ad08525da8ddd1027f",
-  "a/sim-switch-costs-mnp-fees/index.html": "761d37a004e80fe271155eb36f58495a7d57574bfa28611e46e1bd768f43fd0c",
-  "a/sim-total-cost-by-data/index.html": "13af313314ac49d9623c49c4c6466ff3676ca97188a18620fb6465f4a14e451e",
+  "a/sim-data-usage-estimate/index.html": "d0fdb9df0c3b2078643e875839c760da8f8d4998060ed3db792e4ce0df4affcc",
+  "a/sim-switch-choose-by-usage-pattern/index.html": "5a4402e26db6b429530079d66fd2855293fb6bb8f789e46394e03a30a9c265b4",
+  "a/sim-switch-costs-mnp-fees/index.html": "f201dbbdedd9b87830291726c38db2d00f9ec121aeb0e0af0e68096ff146be33",
+  "a/sim-total-cost-by-data/index.html": "06fef8d7b46b638671ee8adeb480240c45468f97eb55ff907c26dfe3873499db",
   "about/index.html": "8e350106d962af96f292bd9ceb91f9f5e285a36fe6cc0e72fd3e5f4905c32024",
   "ad-policy/index.html": "e568b66b7a79eab41a9c22e2a716a141d34493e1ce9b5554024d19e4e83a6b4c",
   "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
@@ -317,11 +426,11 @@
   "assets/style.css": "e8b37263e2147529ab59fd2c755121553f582165ba542e217b79142cc5351ef2",
   "assets/t.js": "053c839896f239f36a0a66fe93b20a6c2225b04c2b76834563dc315acfc5bce5",
   "assets/tools/total-cost.js": "9132c552e7b01a91f3ad1bcb5c3611d409a676e88ca45baf32c2ca7f48829f34",
-  "changelog/index.html": "a414f3b6b6150e6cc3265bcd07228f9f153e5047297e27a2c9a600eaac71b93e",
-  "index.html": "d8359ffe66ded637f06f75d64f2db82c683bb419a331ce8a6475dbc645e8a3ca",
+  "changelog/index.html": "9d95c45473e887b934ddad3f9f1c1efad3dc8c5645ad9ab6118a075cf2e6982b",
+  "index.html": "7073699fc3584e8e44bd288ce92d074f1ab3afe196abd5b56c56083cf0bf20e6",
   "privacy/index.html": "4e2c6c4aba4b14d9ac45cf62db94293a5753f5c88fcbb27656f9f5c0c1931869",
   "robots.txt": "aa831829463fd0a3ad6993804c858b4127d9b2b5e02ea6d7cd86479240ad850e",
-  "sitemap.xml": "1c114093f4b20034e104d22007d12a339498b05bf025de45eacc210e3647207b",
+  "sitemap.xml": "a1149dd5138def2a493d1441292e883492e6b4cdf1c2af9d3fc3a892f5673c68",
   "tools/total-cost/index.html": "d3f2192f222fe23e6b682b322860cb83da09c136522be820ee88a82fc04ec746"
  },
  "prices": {
