@@ -598,18 +598,128 @@
     "povo-library-043"
    ],
    "url_path": "a/sim-comparison-align-conditions/"
+  },
+  "sim-006": {
+   "cited": [
+    "rakuten-roaming-guide",
+    "rakuten-overseas",
+    "povo-roaming",
+    "ahamo-roaming",
+    "povo-spec-detail",
+    "povo-spec-detail",
+    "povo-spec-detail",
+    "povo-spec-detail",
+    "rakuten-overseas",
+    "iijmio-spec",
+    "ahamo-roaming",
+    "ahamo-roaming",
+    "ahamo-roaming",
+    "ahamo-roaming",
+    "rakuten-overseas",
+    "rakuten-saikyo",
+    "rakuten-overseas",
+    "rakuten-roaming-guide",
+    "povo-roaming",
+    "povo-roaming",
+    "povo-spec-detail",
+    "iijmio-spec",
+    "ahamo-roaming",
+    "ahamo-plan",
+    "ahamo-plan",
+    "ahamo-roaming",
+    "ahamo-roaming",
+    "ahamo-roaming",
+    "ahamo-roaming",
+    "rakuten-overseas",
+    "rakuten-saikyo",
+    "rakuten-overseas",
+    "rakuten-roaming-guide",
+    "povo-roaming",
+    "iijmio-spec",
+    "povo-roaming",
+    "povo-roaming",
+    "ahamo-roaming",
+    "ahamo-plan",
+    "ahamo-roaming",
+    "ahamo-roaming",
+    "ahamo-plan",
+    "rakuten-overseas",
+    "rakuten-overseas",
+    "ahamo-roaming",
+    "rakuten-overseas",
+    "rakuten-overseas",
+    "ahamo-roaming",
+    "rakuten-roaming-guide",
+    "ahamo-roaming",
+    "ahamo-leave",
+    "ahamo-plan",
+    "ahamo-plan",
+    "ahamo-roaming",
+    "ahamo-leave",
+    "rakuten-overseas",
+    "rakuten-roaming-guide",
+    "rakuten-saikyo",
+    "povo-roaming",
+    "povo-spec-detail",
+    "iijmio-spec"
+   ],
+   "links": [],
+   "offers": [
+    [
+     "rakuten-mobile",
+     "NONE"
+    ],
+    [
+     "ahamo",
+     "NONE"
+    ],
+    [
+     "povo",
+     "NONE"
+    ],
+    [
+     "ahamo",
+     "NONE"
+    ],
+    [
+     "rakuten-mobile",
+     "NONE"
+    ],
+    [
+     "povo",
+     "NONE"
+    ],
+    [
+     "iijmio",
+     "NONE"
+    ]
+   ],
+   "path": "a/esim-overseas-daily-usage-days-calc/index.html",
+   "sources": [
+    "ahamo-plan",
+    "ahamo-roaming",
+    "ahamo-leave",
+    "rakuten-overseas",
+    "rakuten-roaming-guide",
+    "rakuten-saikyo",
+    "povo-roaming",
+    "povo-spec-detail",
+    "iijmio-spec"
+   ],
+   "url_path": "a/esim-overseas-daily-usage-days-calc/"
   }
  },
  "base_url": "https://yanagi-uchi.github.io/sim-cost-notes",
- "build_id": "f5a9ba7f9ae74226",
+ "build_id": "a275fdbe63397138",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "404.html": "0ae3cd35e2ca42a5424f9e3028f58e5f6b5a61f2035996d78d3ee1fdd19c99ee",
-  "a/sim-comparison-align-conditions/index.html": "040b469e18ec9e04ce16d18fabda4eb967ce69b6b4ba77122dc6f3f46169d60a",
+  "a/esim-overseas-daily-usage-days-calc/index.html": "f0c911cd3def1430cac27b8931fd21c05c3c4ed49c7771b082a0a85783b5cd6c",
+  "a/sim-comparison-align-conditions/index.html": "7bf72ea1018794a25607574cbb81c75e7a39be9fc93a43186cd7f76fde06c13d",
   "a/sim-data-usage-estimate/index.html": "79edb5b3cc73d7cc69b4a0287196c7afdd5bc313ac0b88a569927a94818eea56",
-  "a/sim-switch-choose-by-usage-pattern/index.html": "c7bc07c7c57d3d92b11bffd4be038fe0b4751ebad0dd30faf362393297e8e2d9",
-  "a/sim-switch-costs-mnp-fees/index.html": "db0203e056a93fe15f8cb8900a80ab5c5c1ced4befcd90da9440607f1be35d45",
+  "a/sim-switch-choose-by-usage-pattern/index.html": "aed6bb558fce1410a55a879395d29e0b3cb31511b6d757dd0d1ffb83af7c8b0f",
+  "a/sim-switch-costs-mnp-fees/index.html": "13a6189da110528e9d1e665171324641de01424e25473c3a88117a54ae29b972",
   "a/sim-total-cost-by-data/index.html": "408e4a907b0c89df6eaf858dd1352d09292e479b3f92bfd362800fed5be62271",
   "about/index.html": "8e350106d962af96f292bd9ceb91f9f5e285a36fe6cc0e72fd3e5f4905c32024",
   "ad-policy/index.html": "e568b66b7a79eab41a9c22e2a716a141d34493e1ce9b5554024d19e4e83a6b4c",
@@ -618,11 +728,11 @@
   "assets/style.css": "e8b37263e2147529ab59fd2c755121553f582165ba542e217b79142cc5351ef2",
   "assets/t.js": "053c839896f239f36a0a66fe93b20a6c2225b04c2b76834563dc315acfc5bce5",
   "assets/tools/total-cost.js": "9132c552e7b01a91f3ad1bcb5c3611d409a676e88ca45baf32c2ca7f48829f34",
-  "changelog/index.html": "96d7527efc3f59b29d2073088c8acc4386e069e5aab568e67a0dfd2d73d88bcf",
-  "index.html": "7344c63c6323723ba15455487405c255d9529fa903b7eb458720b1da23e2053f",
+  "changelog/index.html": "aa5679198ac0c5018272f529a059143e4b0920a48ab4d88e707501254f2d28c0",
+  "index.html": "56c4e939a3685f4bfa885d3436ca83feeb38b8d69293260c6a982be56761b2ea",
   "privacy/index.html": "4e2c6c4aba4b14d9ac45cf62db94293a5753f5c88fcbb27656f9f5c0c1931869",
   "robots.txt": "aa831829463fd0a3ad6993804c858b4127d9b2b5e02ea6d7cd86479240ad850e",
-  "sitemap.xml": "0199063eb7a2bf2a1e3e75d3b61d13eb70bd841b37de05f3e76b50195c3b72dd",
+  "sitemap.xml": "22deb5270d876b4efde676eb63189584dfd765553b08232379633e260827540f",
   "tools/total-cost/index.html": "017cc14c887002851689981bcdc6b3825e96c004da7e56f7c3e78ecf6a53f21e"
  },
  "prices": {
