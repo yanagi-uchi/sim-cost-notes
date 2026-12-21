@@ -710,7 +710,7 @@
   }
  },
  "base_url": "https://yanagi-uchi.github.io/sim-cost-notes",
- "build_id": "41ba42a41848d675",
+ "build_id": "4e06441c267aa98a",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -733,7 +733,7 @@
   "privacy/index.html": "4e2c6c4aba4b14d9ac45cf62db94293a5753f5c88fcbb27656f9f5c0c1931869",
   "robots.txt": "aa831829463fd0a3ad6993804c858b4127d9b2b5e02ea6d7cd86479240ad850e",
   "sitemap.xml": "22deb5270d876b4efde676eb63189584dfd765553b08232379633e260827540f",
-  "tools/total-cost/index.html": "b7fdcfed4c5bf95699cf44f4f2e1b71f7cdf1579d16cd46ad1780b7f3a6812f1"
+  "tools/total-cost/index.html": "0e3810f4d21e0f05d3601ff79b2dd7c4bff9433e35210c631ca29d8c13f01098"
  },
  "prices": {
   "current": [
