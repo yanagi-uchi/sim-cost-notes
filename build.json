@@ -892,32 +892,32 @@
   }
  },
  "base_url": "https://yanagi-uchi.github.io/sim-cost-notes",
- "build_id": "819423e46a8a6683",
+ "build_id": "b7f840b3008d4915",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "404.html": "0ae3cd35e2ca42a5424f9e3028f58e5f6b5a61f2035996d78d3ee1fdd19c99ee",
-  "a/esim-overseas-daily-usage-days-calc/index.html": "de2ff0d5f334716c929ae852c0cab4adb12d0e085b150185f10dc0a3e6a4f8d8",
-  "a/sim-2year-total-ratio-by-data/index.html": "a40c1f073dc1d8f7d3dad1e9678b4ea7d2619183ea27f3d29c267638cd08def3",
-  "a/sim-comparison-align-conditions/index.html": "22453d38e632f983760100fd4fab345ae3acdb2e313e0e68ec40193481d4a65f",
-  "a/sim-data-usage-estimate/index.html": "d1a6de91b09d0a534cb0908ee3da5dea0d523be1a717ad99fe37124f5d153843",
-  "a/sim-switch-choose-by-usage-pattern/index.html": "9eb87e6f370cfc3cbbc8fd0e22e553eb2ee42a12b086802d2c10fd77c0c16345",
-  "a/sim-switch-costs-mnp-fees/index.html": "4851b3dfb158221997c2da038f86f1b3f6cb9eb201c54261b4afad0b8a1d6134",
-  "a/sim-switch-stay-vs-move-breakeven/index.html": "f79c01c87a3b652f4edfa55e51cb5c8a40bff313974747f7982b2e955923e354",
-  "a/sim-total-cost-by-data/index.html": "35fd7acd05ed891881018f8cdbf4af4907fe1ec5230ea429a8f95cd5ccbbbf9e",
+  "a/esim-overseas-daily-usage-days-calc/index.html": "b8ab915c05d8744505556ae5cd61b46f5a187cc8a5f433a5f626322781daee81",
+  "a/sim-2year-total-ratio-by-data/index.html": "83370df6828903e92a9fa15e4436e2e3f48c3cba10d76bc51c5446a4d3f623c7",
+  "a/sim-comparison-align-conditions/index.html": "454ebb0b5e0bab295b3e0c8d650c72039123cf83dfec1149dc07be9734b9f3ff",
+  "a/sim-data-usage-estimate/index.html": "b8e63502bf5c608504fab2721879b92ed3c6fd783f2fb5e09ea87848690c1d4f",
+  "a/sim-switch-choose-by-usage-pattern/index.html": "24cc2fcfb1fcc4d2d6e7be1f94dba6753fe32d978d246f9f3a0917070f638905",
+  "a/sim-switch-costs-mnp-fees/index.html": "ab01b7828cbaf376dc89503d6f5d75952b0bcce07ad75e77dc4d6209c4dc4dee",
+  "a/sim-switch-stay-vs-move-breakeven/index.html": "853690cf92d865053a2e4bdda48f6a456189d43faa6dc831fc9985d5e6c8b79f",
+  "a/sim-total-cost-by-data/index.html": "9b1d2e81adf3bc3bafa1f207c56df7c6d33309dbae7e9f01aa7a6d41d40d365b",
   "about/index.html": "8e350106d962af96f292bd9ceb91f9f5e285a36fe6cc0e72fd3e5f4905c32024",
   "ad-policy/index.html": "e568b66b7a79eab41a9c22e2a716a141d34493e1ce9b5554024d19e4e83a6b4c",
   "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
-  "assets/prices.json": "d5c24e053dd2a5cdd761c1145e25ed42c245a881c0188d994590dec3235f40f8",
-  "assets/style.css": "e8b37263e2147529ab59fd2c755121553f582165ba542e217b79142cc5351ef2",
-  "assets/t.js": "053c839896f239f36a0a66fe93b20a6c2225b04c2b76834563dc315acfc5bce5",
+  "assets/prices.json": "aa42059cfbefbbb738ae229d3a823a0486a096c9d0a80022259b79340479dd57",
+  "assets/style.css": "14bebb19bc33b96aad0b9a4cc7c419faaffb6232bec2120c353e664e56e4bbed",
+  "assets/t.js": "44129bf950c13b764e6a06b8af228e9916c7dbf59b4f7bf95144af752b2002b6",
   "assets/tools/total-cost.js": "9132c552e7b01a91f3ad1bcb5c3611d409a676e88ca45baf32c2ca7f48829f34",
   "changelog/index.html": "e998a2ba265a88549fa57d35c8b89382735c6cde27b3169bcf45ab88f10e83aa",
   "index.html": "7f94900082ecc8937120f21ca7e0f04d44a8c4f8c37a0d51f4830fa463fefabe",
   "privacy/index.html": "4e2c6c4aba4b14d9ac45cf62db94293a5753f5c88fcbb27656f9f5c0c1931869",
   "robots.txt": "aa831829463fd0a3ad6993804c858b4127d9b2b5e02ea6d7cd86479240ad850e",
   "sitemap.xml": "f822be31a2220148b043433846a069789ac7501e5513af7acbab2919883bef6e",
-  "tools/total-cost/index.html": "fbb664516e0ed0dbcfb6631bf07a7bc126a11d5f6348a945b8efe44de00ed294"
+  "tools/total-cost/index.html": "f6455c3b86eda5d90e5fb829dc306723ba00b90934958b3306bd78d2365d4e74"
  },
  "prices": {
   "current": [
@@ -929,7 +929,7 @@
    "mineo-30"
   ],
   "hidden": [],
-  "next_expiry": "2027-01-06"
+  "next_expiry": "2027-01-08"
  },
  "schema": "affiliate-desk-build/1",
  "site_id": "sim",
