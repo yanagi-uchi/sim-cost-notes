@@ -28,19 +28,19 @@ if(c.installment_balance&&e.billing==="monthly"&&m<c.installment_balance.months)
 return"／"+esc(s.join("／"))}
 function render(){var m=Math.max(1,Math.min(60,parseInt(mo.value,10)||12));
 var on=data.filter(function(e){var b=document.getElementById("psim-"+e.id);return b&&b.checked&&current(e)});
-if(!on.length){out.innerHTML="比べるプランを選んでください。";return}
+if(!on.length){out.setAttribute("data-valid","0");out.innerHTML="比べるプランを選んでください。";return}
 var rows=on.map(function(e){return{e:e,t:total(e,m),miss:missing(e,m)}});
 var taxes={},bills={};on.forEach(function(e){taxes[e.tax]=1;bills[e.billing]=1});
 var comparable=Object.keys(taxes).length===1&&Object.keys(bills).length===1&&rows.every(function(r){return!r.miss.length});
 if(so.checked&&comparable)rows.sort(function(a,b){return a.t-b.t});
-out.innerHTML=(Object.keys(taxes).length>1?'<p class="warn">税込と税別のプランが混じっています。そのままでは比べられません。</p>':"")+
+out.setAttribute("data-valid","1");out.innerHTML=(Object.keys(taxes).length>1?'<p class="warn">税込と税別のプランが混じっています。そのままでは比べられません。</p>':"")+
 (so.checked&&!comparable?'<p class="warn">条件が違うプラン（税・支払い方・総額に含めていない費用）があるため、総額の小さい順には並べていません。</p>':"")+
 '<div class="tablewrap"><table class="prices"><thead><tr><th>プラン</th><th>総額（計算値）</th><th>内訳</th><th>税</th><th>条件・確認日</th></tr></thead><tbody>'+
 rows.map(function(r){var e=r.e,c=e.campaign;return"<tr><th scope=\"row\">"+esc(e.name+" "+e.plan)+"</th><td>"+yen(r.t)+(r.miss.length?'<br><small class="warn">不完全：総額に含めていない費用あり</small>':"")+"<br><small>"+(e.billing==="course"?(e.term_label||"受講期間 "+e.term_months+" か月"):m+" か月")+"</small></td><td>"+
 (e.billing==="course"?"受講料 "+yen(e.course_fee):"月額 "+yen(e.monthly_fee))+"・初期費用 "+yen(e.initial_fee)+((e.extra_fees||[]).length?"・追加費用あり":"")+"</td><td>"+esc(e.tax)+"</td><td>"+esc(e.conditions)+cnote(e,m)+
 (c?"／キャンペーン："+esc(c.text)+"（"+esc(String(c.until).slice(0,10))+" まで）":"")+"<br><small>"+esc(String(e.checked_at).slice(0,16).replace("T"," "))+' に<a href="'+esc(e.source_url)+'" rel="noopener" target="_blank">公式ページ</a>で確認</small></td></tr>'}).join("")+"</tbody></table></div>"}
 fetch("../../assets/prices.json").then(function(r){return r.json()}).then(function(d){data=d.filter(current);
-if(!data.length){out.textContent="いま表示できる料金がありません（確認から期限が過ぎたため）。各社の公式ページで確認してください。";return}
+if(!data.length){out.setAttribute("data-valid","0");out.textContent="いま表示できる料金がありません（確認から期限が過ぎたため）。各社の公式ページで確認してください。";return}
 list.innerHTML=data.map(function(e){return'<label><input type="checkbox" id="psim-'+esc(e.id)+'" checked> '+esc(e.name+" "+e.plan)+"（"+esc(e.tax)+"）</label>"}).join("");
 list.addEventListener("change",render);mo.addEventListener("input",render);so.addEventListener("change",render);render()})
-.catch(function(){out.textContent="料金データを読み込めませんでした。"})})();
+.catch(function(){out.setAttribute("data-valid","0");out.textContent="料金データを読み込めませんでした。"})})();
