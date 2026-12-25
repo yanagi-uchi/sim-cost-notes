@@ -892,7 +892,7 @@
   }
  },
  "base_url": "https://yanagi-uchi.github.io/sim-cost-notes",
- "build_id": "fc52a804178e2a06",
+ "build_id": "888b84335c302cfc",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -906,11 +906,11 @@
   "a/sim-switch-stay-vs-move-breakeven/index.html": "853690cf92d865053a2e4bdda48f6a456189d43faa6dc831fc9985d5e6c8b79f",
   "a/sim-total-cost-by-data/index.html": "9b1d2e81adf3bc3bafa1f207c56df7c6d33309dbae7e9f01aa7a6d41d40d365b",
   "about/index.html": "8e350106d962af96f292bd9ceb91f9f5e285a36fe6cc0e72fd3e5f4905c32024",
-  "ad-policy/index.html": "e568b66b7a79eab41a9c22e2a716a141d34493e1ce9b5554024d19e4e83a6b4c",
+  "ad-policy/index.html": "916e7515b44057156b710c065953fd8e33d5679a1d8e2c6faa97a50aba9c1ae1",
   "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
   "assets/prices.json": "aa42059cfbefbbb738ae229d3a823a0486a096c9d0a80022259b79340479dd57",
   "assets/style.css": "431cd9a4564136e8d0da37fe52adc8bff4a559962ce2d01ffd60acf7bbe6febb",
-  "assets/t.js": "bbb9b3dc1ad91f5e94719cbbaad4611cd262d2873c26f0f8d92309b2689b3f23",
+  "assets/t.js": "2cf7ddddf05497e274f9d72746a5d9bd7f270ca47dc372079890c0b0c092e901",
   "assets/tools/total-cost.js": "e522e9c45769fc712a25579587303a911129c2c6dc37747545928d90531e62fa",
   "changelog/index.html": "e998a2ba265a88549fa57d35c8b89382735c6cde27b3169bcf45ab88f10e83aa",
   "index.html": "7f94900082ecc8937120f21ca7e0f04d44a8c4f8c37a0d51f4830fa463fefabe",
