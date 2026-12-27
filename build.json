@@ -1044,15 +1044,58 @@
     "povo-info-cancel"
    ],
    "url_path": "a/mnp-fee-by-channel-and-reservation-days/"
+  },
+  "sim-010": {
+   "cited": [
+    "soumu-phishing",
+    "soumu-phishing",
+    "soumu-phishing",
+    "soumu-phishing",
+    "docomo-confirmation",
+    "docomo-confirmation",
+    "docomo-confirmation",
+    "rakuten-phishing",
+    "mineo-price",
+    "ahamo-plan",
+    "mineo-price",
+    "mineo-price",
+    "ahamo-plan",
+    "mineo-price",
+    "ahamo-leave",
+    "mineo-price",
+    "mineo-price"
+   ],
+   "links": [],
+   "offers": [
+    [
+     "mineo",
+     "NONE"
+    ],
+    [
+     "ahamo",
+     "NONE"
+    ]
+   ],
+   "path": "a/github-io-sim-info-check/index.html",
+   "sources": [
+    "soumu-phishing",
+    "docomo-confirmation",
+    "rakuten-phishing",
+    "ahamo-plan",
+    "ahamo-leave",
+    "mineo-price"
+   ],
+   "url_path": "a/github-io-sim-info-check/"
   }
  },
  "base_url": "https://yanagi-uchi.github.io/sim-cost-notes",
- "build_id": "2d8f8b2b9bf7fda0",
+ "build_id": "7722a0f672768dcd",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "404.html": "0ae3cd35e2ca42a5424f9e3028f58e5f6b5a61f2035996d78d3ee1fdd19c99ee",
   "a/esim-overseas-daily-usage-days-calc/index.html": "78e8bc39f0e18775937a57e1f058100e472548b68010b8460bcf6265733ced80",
+  "a/github-io-sim-info-check/index.html": "6ac41d900d77a4664b9e0bfddac8df691dc32aa6b274c8daef192da87e6f7091",
   "a/mnp-fee-by-channel-and-reservation-days/index.html": "4ef210fac9eaf302dd256e29ed8178ceb3abf49fb7940edc98686b769308bed0",
   "a/sim-2year-total-ratio-by-data/index.html": "b7c295c43acc1dd3155e04521f215463a294f429234994dbe91955004bcff250",
   "a/sim-comparison-align-conditions/index.html": "0490b18692e60537fac84e32d102fc58ebbc1338e240f0c62bebe02e5a36e0d3",
@@ -1068,11 +1111,11 @@
   "assets/style.css": "431cd9a4564136e8d0da37fe52adc8bff4a559962ce2d01ffd60acf7bbe6febb",
   "assets/t.js": "2cf7ddddf05497e274f9d72746a5d9bd7f270ca47dc372079890c0b0c092e901",
   "assets/tools/total-cost.js": "e522e9c45769fc712a25579587303a911129c2c6dc37747545928d90531e62fa",
-  "changelog/index.html": "5e3315b1fd16c537d5303785d1d3812ce1d0e153b0b7ecba1cce9761e9299b20",
-  "index.html": "deb79b005d768ec8aec4403101566b403c093d1f4dff311a94244946977ed6da",
+  "changelog/index.html": "3819d281612445e6ef896fb51b588141278867f386b7d28377da698dbf4003f1",
+  "index.html": "2328f9e82f9fc454ce568866a0bf29988f59fa32cb568249bf044085559ec9c2",
   "privacy/index.html": "4e2c6c4aba4b14d9ac45cf62db94293a5753f5c88fcbb27656f9f5c0c1931869",
   "robots.txt": "aa831829463fd0a3ad6993804c858b4127d9b2b5e02ea6d7cd86479240ad850e",
-  "sitemap.xml": "59bd916f02e7f661d30f73da1e63920b50cb39916c577b1b41cc5fec7963f315",
+  "sitemap.xml": "e370d9aa9db09f8e5504e1e5bddcc841afd1e3b5e0cbd08d35d9499244116e64",
   "tools/total-cost/index.html": "56a19aa14e3e6fbb262f40acf3d367f04f3b067957665c33c4edf4661703a7b2"
  },
  "prices": {
