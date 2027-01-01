@@ -1282,27 +1282,27 @@
   }
  },
  "base_url": "https://yanagi-uchi.github.io/sim-cost-notes",
- "build_id": "4dba3202052d9fd7",
+ "build_id": "f2f9597ddde11988",
  "env": "PUBLIC",
  "files": {
   ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "404.html": "0ae3cd35e2ca42a5424f9e3028f58e5f6b5a61f2035996d78d3ee1fdd19c99ee",
-  "a/esim-overseas-daily-usage-days-calc/index.html": "b4f118f70baab314f99bd7211eea8f7cb4f5ddeeedc68dd9412df90cec628f18",
-  "a/github-io-sim-info-check/index.html": "9694985fc3f4e2a4fe6bb4e9ecf8707038a3abb796c46102cb8018789e9b94a0",
-  "a/mnp-fee-by-channel-and-reservation-days/index.html": "5e0747e01b4e5eae2b72d2327d0b3cd0e80d8a270b764b9160103538095f8bb8",
-  "a/overseas-travel-esim-choose-by-hours/index.html": "4beaee7a6295fefe5e4e8c78a926b1d541fbfd03602ce40df9a02a60e3eb0db7",
-  "a/sim-2year-total-ratio-by-data/index.html": "9f4cd514329b1758cdd86415cc02c1d790353f6b3c91c3d70416afa490b6bc34",
-  "a/sim-5-company-two-year-index/index.html": "4e65b8466550bb662d2443e444374a7634f473cb57ee70e5d3bebff48d783fed",
-  "a/sim-comparison-align-conditions/index.html": "be4fe27045c5ddf2fe62d4a876b3f61109d5212df772bc3703da3c2ae831663d",
-  "a/sim-data-usage-estimate/index.html": "c3a191d5e9e727dd46540cdc8c832e29fc4ddb28c664d81859b1b6ad8a5f1dfd",
-  "a/sim-switch-choose-by-usage-pattern/index.html": "8a91b6c8bf9fe35c52ea800f112b38a11115d591b962ceaf38469d40c85a9f83",
-  "a/sim-switch-costs-mnp-fees/index.html": "1c7d6504e6cba10ab15e0b22d583fc9b80778157b164f9e602c4e9b0fc98e108",
-  "a/sim-switch-stay-vs-move-breakeven/index.html": "59e7641ea6b17ad7e571b003c96c43023782e6d08c1142537cea612c8d562984",
-  "a/sim-total-cost-by-data/index.html": "3c66f85594d89f7f2523485e4127b9bcbbcb58e1edb1be82078e4f5f9d82913a",
+  "a/esim-overseas-daily-usage-days-calc/index.html": "46bbc7119d62082043f910f2fa44e74ced04f1044d248f1529a0cbf3416cdfda",
+  "a/github-io-sim-info-check/index.html": "8a884c27c84b153d8c1e78ff6969caeebc2303c99d274084405e21e603a09557",
+  "a/mnp-fee-by-channel-and-reservation-days/index.html": "50f0f0d6434aa31947848c9cf4c912c21e71182801b5d6582af63aef933dd8d8",
+  "a/overseas-travel-esim-choose-by-hours/index.html": "0e39971cc8ed99809ec76baf13d0d502a8814bef671935f013a1ec58f1eb5af7",
+  "a/sim-2year-total-ratio-by-data/index.html": "ad683b28ef48cfa73658ce70c33f51e3a8cfa9bbe9f024a1ba5685f2452d8a4b",
+  "a/sim-5-company-two-year-index/index.html": "1dd20af0978efd8697975370f841ca9834e244ae76707b9e693673385052a92c",
+  "a/sim-comparison-align-conditions/index.html": "865685a597bdb23f9c4a111d65b9c963f582d9e8f5e99f43bcc3671ea26a4305",
+  "a/sim-data-usage-estimate/index.html": "74c1fdbadcbc9f39afddf9b8d4eb373c0c724a69be0f52474af44533aa09d4ad",
+  "a/sim-switch-choose-by-usage-pattern/index.html": "514f1fb4a239306a293157e5e77e1a2225fcdef63e75523b70d2d1bc4acbc84d",
+  "a/sim-switch-costs-mnp-fees/index.html": "1dfd30297f7cf595345721ffb46fa8cb14c7abc0f63da8d96355a0450f44d1f7",
+  "a/sim-switch-stay-vs-move-breakeven/index.html": "490b18e6be7b3f65a532251586d38f4c0ed1f821ab81a625cc5346202a7c6252",
+  "a/sim-total-cost-by-data/index.html": "c18071d13d2ea1712a76dc08f4ab38c8259580df6c6efafa0dd9a70f6b5b8671",
   "about/index.html": "8e350106d962af96f292bd9ceb91f9f5e285a36fe6cc0e72fd3e5f4905c32024",
   "ad-policy/index.html": "916e7515b44057156b710c065953fd8e33d5679a1d8e2c6faa97a50aba9c1ae1",
   "assets/config.js": "83a0a0b18e44f121c9eb0a5014145125592c62795b6a0b350c79747f7e8fc1f3",
-  "assets/prices.json": "dede6e7de307fd592011d6825651be249638fd158f39657654188407b6dcf440",
+  "assets/prices.json": "ba7d0ef86b37b02fc0e9466b9b178b6248caed24234ba5bd64698a139df46dad",
   "assets/style.css": "431cd9a4564136e8d0da37fe52adc8bff4a559962ce2d01ffd60acf7bbe6febb",
   "assets/t.js": "2cf7ddddf05497e274f9d72746a5d9bd7f270ca47dc372079890c0b0c092e901",
   "assets/tools/total-cost.js": "e522e9c45769fc712a25579587303a911129c2c6dc37747545928d90531e62fa",
@@ -1311,7 +1311,7 @@
   "privacy/index.html": "4e2c6c4aba4b14d9ac45cf62db94293a5753f5c88fcbb27656f9f5c0c1931869",
   "robots.txt": "aa831829463fd0a3ad6993804c858b4127d9b2b5e02ea6d7cd86479240ad850e",
   "sitemap.xml": "bda872e2eec5262f66eeb929007df132e85481abc00c0435fd3ad263a4c5bf2e",
-  "tools/total-cost/index.html": "953b879a98724abe3e51f00bbd3a39fa59aa2d83393129300df71dce1283e1e3"
+  "tools/total-cost/index.html": "a57bdeb4a539dc91464b76549e0fd8f23953dba4668d4cb936ced02d314757f2"
  },
  "prices": {
   "current": [
@@ -1323,7 +1323,7 @@
    "mineo-30"
   ],
   "hidden": [],
-  "next_expiry": "2027-01-14"
+  "next_expiry": "2027-01-15"
  },
  "schema": "affiliate-desk-build/1",
  "site_id": "sim",
